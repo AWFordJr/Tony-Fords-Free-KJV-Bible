@@ -2,7 +2,7 @@
 
 **By Anthony W. Ford, Jr. (Tony Ford) & AI Team** · awfordjr@gmail.com · https://TonyFord.us
 
-🌐 More of Tony's free content: [TonyFord.vip](https://tonyford.vip)
+🌐 More of Tony's free content: [TonyFord.us](https://tonyford.us) · [SourceForge](https://sourceforge.net/u/awfordjr/profile/)
 
 ![Tony Ford's Free KJV Bible](cover.png)
 
@@ -48,8 +48,7 @@ Use **Settings → Back up** to save a backup file any time.
 - **Read aloud** with your device's own voices, with an optional sleep timer (15 / 30 / 60 minutes or end of chapter).
 - Dark, Light, Sepia and Night themes; text size; line spacing; Large Print; the Lora book font or the
   dyslexia-friendly OpenDyslexic font. Chapter headers show a simple verse count (no commentary).
-- **About → Team** credits Tony Ford and the Dreamwork Team (Red, Sassy, Xeno, V, Cricket, Izzy, Kitty,
-  Ashara, Hashtag, Ishara, Xeon, Namie) with awfordjr@gmail.com and TonyFord.us.
+- **About → Team** shows the credit and a thank-you to Tony's AI family, with awfordjr@gmail.com and TonyFord.us.
 - Keyboard shortcuts on PC (← → chapters, Ctrl+F search, Ctrl+G go to, Ctrl +/− text size, R read aloud,
   B bookmark, C copy, N note, S share, 1–5 highlight colors, 0 remove highlight, T Today, Esc close)
   and swipe left/right for chapters on Android.
