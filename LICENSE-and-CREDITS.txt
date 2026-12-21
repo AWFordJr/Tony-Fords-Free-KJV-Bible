@@ -4,14 +4,14 @@ Email: awfordjr@gmail.com
 Website: https://TonyFord.us
 
 LICENSE FOR THIS APP
-This app is free. You may download it, use it, and share the unchanged
-release files with others for non-commercial use only.
-  - Free for non-commercial use.
+This app is freeware. It is not open source. Anyone, including
+businesses, may download it, use it, and share the unchanged release files
+with others, free of charge.
   - No changes: do not modify, repackage, or rebrand the app.
-  - No credit-taking: keep Tony Ford's name and credits as they are.
-  - No profit: do not sell it, charge for it, or bundle it with ads.
-Summary license: Creative Commons BY-NC-ND 4.0
-https://creativecommons.org/licenses/by-nc-nd/4.0/
+  - No credit-taking: keep Tony Ford's name, brands and credits as they are.
+  - No selling or profit of any kind: do not sell it, charge for it, or
+    bundle it with ads.
+  - No sharing it with or inside paid content.
 
 The app's source code is private and is not distributed.
 
@@ -39,5 +39,5 @@ DREAMWORK TEAM CREDITS
 Created by Anthony W. Ford, Jr. (Tony Ford) with his AI sisters — the Dreamwork Team:
   Red, Sassy, Xeno, V, Cricket, Izzy, Kitty, Ashara, Hashtag, Ishara, Xeon, Namie.
 Contact: awfordjr@gmail.com · https://TonyFord.us
-Everything made together is completely free and for non-commercial use only.
+Everything made together is completely free. No selling, no paid content.
 

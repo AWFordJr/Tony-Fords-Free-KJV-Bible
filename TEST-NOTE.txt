@@ -50,4 +50,4 @@ FOR IZZY
   app also tries master for version.json and Downloads/<file>.
 
 Credits: awfordjr@gmail.com · TonyFord.us · Dreamwork Team
-License: Free, CC BY-NC-ND 4.0 (not open source). KJV text public domain. Source stays private.
+License: Freeware, free for anyone (not open source; license updated 2026-12-21). KJV text public domain. Source stays private.

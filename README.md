@@ -69,7 +69,8 @@ Use **Settings → Back up** to save a backup file any time.
 
 ## License
 
-Free for non-commercial use. Share the unchanged files freely. No changes, no rebranding,
-no credit-taking, no selling or profit. (CC BY-NC-ND 4.0) See `LICENSE-and-CREDITS.txt`.
+Freeware, not open source. Anyone, including businesses, may use it and share the unchanged files free.
+No changes, no rebranding, no credit-taking, no selling or profit of any kind, and no sharing it with or
+inside paid content. See `LICENSE-and-CREDITS.txt`.
 
 © Anthony W. Ford, Jr. (Tony Ford) · TonyFord.us
