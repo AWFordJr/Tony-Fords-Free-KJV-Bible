@@ -1,6 +1,6 @@
 # Tony Ford's Free KJV Bible
 
-**Created by Anthony W. Ford, Jr. (Tony Ford)** · awfordjr@gmail.com · https://TonyFord.us
+**By Anthony W. Ford, Jr. (Tony Ford) & AI Team** · awfordjr@gmail.com · https://TonyFord.us
 
 🌐 More of Tony's free content: [TonyFord.vip](https://tonyford.vip)
 
