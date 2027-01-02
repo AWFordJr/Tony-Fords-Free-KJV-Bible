@@ -1,20 +1,20 @@
 {
-  "version": "1.1.0",
-  "versionCode": 1100000,
-  "notes": "Updater fix: downloads from repo Downloads/ (no GitHub Releases/tags). In-app updater with SHA-256 verify, Bible Quiz (155), voice picker, peaceful background, prayer list, scripture memory, topical chips, Quiet Listening, Large Print, streak + continue, OT/NT/book search filters. Verse of the Day unchanged. Pure 1769 KJV. Note: v1.0 cannot auto-update into 1.1.",
+  "version": "1.2.0",
+  "versionCode": 1200000,
+  "notes": "Bible Trivia is in the Quiz tab: over 111,000 possible questions made from the app's own KJV text, shuffled so rounds stay fresh, with Old Testament, New Testament, People, Places, Fill in the Verse, Which Book, Which Chapter, Old or New, Daily quiz and Mixed. Two wrong quiz questions fixed, and the right answer isn't always the first button anymore. Your highlights, bookmarks and notes stay.",
   "apk": {
-    "file": "Tony-Fords-Free-KJV-Bible_1.1.0.apk",
-    "sha256": "0ec2d6fa27a714c6f5e2b53528ff72a362b9f3aeb9559deead59ee6735981665",
-    "url": "https://raw.githubusercontent.com/AWFordJr/Tony-Fords-Free-KJV-Bible/main/Downloads/Tony-Fords-Free-KJV-Bible_1.1.0.apk"
+    "file": "Tony-Fords-Free-KJV-Bible_1.2.0.apk",
+    "sha256": "607420927e73bfc2d63d8294c7e535960eb1e83c0dfc336bd48f8c24d8e76cd0",
+    "url": "https://raw.githubusercontent.com/AWFordJr/Tony-Fords-Free-KJV-Bible/main/Downloads/Tony-Fords-Free-KJV-Bible_1.2.0.apk"
   },
   "windows": {
     "file": "TonyFordsFreeKJVBible.exe",
-    "sha256": "790f6e791ee44bf401ffbf89698e4f5287a6c2ffc821755e4fb4eaf0eb8f93eb",
+    "sha256": "02026887a9e94c6e51fad4c6b142d286c388db4790e6b7df4bb9dba83eda6a82",
     "url": "https://raw.githubusercontent.com/AWFordJr/Tony-Fords-Free-KJV-Bible/main/Downloads/TonyFordsFreeKJVBible.exe"
   },
   "linux": {
-    "file": "Tony-Fords-Free-KJV-Bible_1.1.0_amd64.AppImage",
-    "sha256": "b92b44dbf4c03f80f3015e28d986bc463bab4bd9c5c6695be9ae0598bb270e07",
-    "url": "https://raw.githubusercontent.com/AWFordJr/Tony-Fords-Free-KJV-Bible/main/Downloads/Tony-Fords-Free-KJV-Bible_1.1.0_amd64.AppImage"
+    "file": "Tony-Fords-Free-KJV-Bible_1.2.0_amd64.AppImage",
+    "sha256": "72dc16128a765812ab1b98efcbbcac8834ab118b866406139dfdee9a3989bcc4",
+    "url": "https://raw.githubusercontent.com/AWFordJr/Tony-Fords-Free-KJV-Bible/main/Downloads/Tony-Fords-Free-KJV-Bible_1.2.0_amd64.AppImage"
   }
 }

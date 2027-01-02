@@ -1,3 +1,16 @@
+Tony Ford's Free KJV Bible 1.2.0 - Test Note
+Built: Thursday, December 31, 2026 (Eastern Time)
+
+- Trivia: 330 rounds (3,150 questions) checked. No question shows its own answer. All 155 written
+  answers match their verses.
+- Linux: run and tested. Android: signed with the same key as 1.1.0; not yet tested on a real phone.
+- Windows: built, NOT yet run on a real Windows PC. Tell us if it gives you trouble.
+- SHA-256 values are in Downloads/SHA256SUMS.txt.
+
+------------------------------------------------------------
+Older notes, version 1.1.0
+------------------------------------------------------------
+
 Tony Ford's Free KJV Bible 1.1.0 - Test Note
 Tested: Monday, November 9, 2026 (Eastern Time / America/New_York)
 

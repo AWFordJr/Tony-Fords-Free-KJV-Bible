@@ -7,19 +7,29 @@
 ![Tony Ford's Free KJV Bible](cover.png)
 
 The complete King James Bible (66 books, 31,102 verses), fully offline, free, with no ads, no account and no tracking.
-Version **1.1.0**. Made for Windows PCs, Linux PCs and Android phones.
+Version **1.2.0**. Made for Windows PCs, Linux PCs and Android phones.
+
+## New in 1.2.0: Bible Trivia
+
+![Bible Trivia](trivia.png)
+
+- **Bible Trivia, in the Quiz tab.** Old Testament, New Testament, People, Places, Fill in the Verse, Which Book, Which Chapter, Old or New, a Daily quiz, and Mixed.
+- **Over 111,000 possible questions,** made from the app's own KJV text. They're shuffled, and ones you've seen lately stay away, so rounds feel new.
+- **Fixed:** two wrong quiz questions, and the right answer isn't always the first button anymore.
+
+Your highlights, bookmarks, notes and settings stay. If you have 1.1, the app can update itself.
 
 ## Downloads
 
 | System | Download | How to run |
 |---|---|---|
 | Windows 10/11 (64-bit) | [**TonyFordsFreeKJVBible.exe**](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible/blob/main/Downloads/TonyFordsFreeKJVBible.exe?raw=1) | Portable: no installer. Put it in any folder and double-click. Uses the Microsoft Edge WebView2 that comes with Windows 10/11. |
-| Linux PC (x86_64) | [**Tony-Fords-Free-KJV-Bible_1.1.0_amd64.AppImage**](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible/blob/main/Downloads/Tony-Fords-Free-KJV-Bible_1.1.0_amd64.AppImage?raw=1) | Portable AppImage: make it executable (`chmod +x`) and run it. |
-| Android 7.0 and newer | [**Tony-Fords-Free-KJV-Bible_1.1.0.apk**](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible/blob/main/Downloads/Tony-Fords-Free-KJV-Bible_1.1.0.apk?raw=1) **(not yet tested on a real phone)** | Copy the APK to your phone, open it and allow "install unknown apps" for your file manager. |
+| Linux PC (x86_64) | [**Tony-Fords-Free-KJV-Bible_1.2.0_amd64.AppImage**](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible/blob/main/Downloads/Tony-Fords-Free-KJV-Bible_1.2.0_amd64.AppImage?raw=1) | Portable AppImage: make it executable (`chmod +x`) and run it. |
+| Android 7.0 and newer | [**Tony-Fords-Free-KJV-Bible_1.2.0.apk**](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible/blob/main/Downloads/Tony-Fords-Free-KJV-Bible_1.2.0.apk?raw=1) **(not yet tested on a real phone)** | Copy the APK to your phone, open it and allow "install unknown apps" for your file manager. |
 
 SHA-256 checksums are in [`Downloads/SHA256SUMS.txt`](Downloads/SHA256SUMS.txt), and test results are in [`TEST-NOTE.txt`](TEST-NOTE.txt).
 
-**Updating from 1.0:** people on version 1.0 need to install 1.1 by hand once (download and replace the app). After that, later updates come through the app's built-in updater.
+**Updating from 1.0:** people on version 1.0 need to install this one by hand once (download and replace the app). After that, later updates come through the app's built-in updater.
 
 Your highlights, bookmarks, notes and settings are saved in a folder named
 **"Tony Ford's Free KJV Bible Data"** right next to the exe or AppImage, so you can carry the
@@ -36,6 +46,7 @@ Use **Settings → Back up** to save a backup file any time.
   Results are ranked with your words highlighted. Recent searches are remembered.
 - **Topics**: type a subject like *marriage*, *forgiveness*, *anxiety* and get the key verses, plus over 4,600
   topics from Nave's Topical Bible.
+- **Bible Trivia**: ten ways to play in the Quiz tab, with over 111,000 possible questions.
 - **Today**: a Verse of the Day, "Continue reading", reading streak, recently read chapters, and **reading plans**
   (Bible in a Year, New Testament in 90 Days, Psalms & Proverbs in 31 Days, Gospels in 30 Days) with progress.
 - **Highlights** in 5 colors, **bookmarks** and **notes**, all listed in *My Bible*. Export them as a
